@@ -155,4 +155,4 @@ Best: `data_dir` outside the web root.
 
 ## License
 
-GPL-2.0-or-later, like b3py.
+GPL-2.0, like b3py.
