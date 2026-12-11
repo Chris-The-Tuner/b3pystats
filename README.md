@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/favicon.svg" width="96" height="96" alt="b3pystats logo"></p>
+
 # b3pystats – public XLRstats website for b3py
 
 A modern, dark stats website for [b3py](https://github.com/Chris-The-Tuner/b3py) bots, in the spirit of the old
